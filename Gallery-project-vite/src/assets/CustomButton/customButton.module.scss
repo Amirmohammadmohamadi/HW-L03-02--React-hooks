@@ -1,0 +1,16 @@
+
+.button {
+    background: linear-gradient(to right , teal , rgb(168, 168, 168));
+    border: none;
+    height: 32px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    color: white;
+    font-size: 20px;
+    font-weight: bolder;
+    grid-column: 2/4;
+    justify-self: center;
+    &:hover {
+        cursor: pointer;
+    }
+}

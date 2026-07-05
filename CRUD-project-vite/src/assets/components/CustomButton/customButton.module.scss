@@ -1,0 +1,18 @@
+
+.addButton {
+    border: none;
+    background-color: teal;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: bolder;
+    height: 32px;
+    align-self: flex-end;
+    cursor: pointer;
+}
+
+.deleteButton {
+    @extend .addButton;
+    background-color: red;
+    border-radius: 20px 20px 20px 0;
+}
